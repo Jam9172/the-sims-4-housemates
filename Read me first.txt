@@ -1,0 +1,55 @@
+THE SIMS 4 HOUSEMATES, V1 BETA: two players in one game of The Sims 4, in one household or as neighbours
+
+This is a beta. It works, but expect a bug here and there, and keep a copy of your saves.
+
+BEFORE YOU START
+- Copy your "saves" folder somewhere safe. It is in Documents/Electronic Arts/The Sims 4.
+- You need two computers, Mac or Windows, on the same home network. In different homes? See DIFFERENT HOMES below.
+- Both need the same game version, the same Housemates, and at least one household that has been played.
+- Use the same packs and mods on both if you can. You can play without that, and the game tells you both. But things from a pack or mod that
+  only one of you has can be missing on the other screen, or be lost for good after you have played on different lots.
+- Housemates does not work together with S4MP, another multiplayer mod, or with other mods that change the main menu.
+
+INSTALL, ON BOTH COMPUTERS
+1. Close The Sims 4.
+2. Make a folder named Housemates in Documents/Electronic Arts/The Sims 4/Mods.
+3. Put housemates.ts4script and Housemates_Phone.package into it. Not deeper: the game only looks one folder deep for script mods.
+4. Start the game, turn on Game Options > Other > "Enable Custom Content and Mods" and "Script Mods Allowed", and start it again.
+
+PLAY
+1. The first time, load a household on both computers. Housemates asks what you want: Host Online, Join Game or Play Alone.
+   From the next start on, the main menu has these three buttons where Play was.
+2. The host picks Host Online. If your computer asks whether The Sims 4 may accept connections, allow it, on private networks only. The question
+   can be hidden behind the game.
+3. The host's game shows a pairing code. The other one picks Join Game and types that code. You pair only once.
+4. After a short loading screen you are both on the host's lot.
+5. Before you stop, one of you presses Save. Wait for "Saved for both of you". It is all saved on the host's computer.
+
+GOOD TO KNOW
+- JOINER: close the game and open it again before you play a save of your own. After joining, your game can't save until you do.
+- Time stands still for both of you while one of you has a window open, such as the map, build mode or a question. The game says so.
+  Pause and speed also count for both.
+- When you travel, pick the other player's Sim to go together, or leave them out to go alone.
+- To talk, click the other player's Sim and pick "Message ...". That isn't saved. From far away, use the Messages app on your phone.
+  It keeps your texts.
+- The game also saves both of you every ten minutes, as "Autosave" in Load Game on the host's computer.
+
+DIFFERENT HOMES
+This is built in, but its makers have not tried it between two homes yet.
+1. Get the same app on both computers that puts them on one private network: Tailscale, Hamachi or Radmin VPN. Follow its own guide until
+   both are in one network, and leave it on while you play.
+2. The host's game then shows a second pairing code, for that app. The other player types that one.
+
+HELP
+In the game: press Ctrl + Shift + C (Mac: Command + Shift + C) and type housemates.help.
+housemates.pair asks for a pairing code again. housemates.host, housemates.join and housemates.alone do the same as the buttons.
+All features and messages: https://github.com/Jam9172/the-sims-4-housemates/blob/main/HOW_TO_PLAY.md
+
+UPDATE
+Close the game and replace the two files with the new ones, on both computers.
+
+REMOVE
+If you have joined somebody, start the game once more first, so your own autosaves are back in their place. Then close it and delete the folder
+Mods/Housemates. What it kept is in the folder Housemates beside Mods. You can delete that too: your texts, the pairing and backups are in it.
+
+This is a free fan-made mod, not made or supported by Electronic Arts.

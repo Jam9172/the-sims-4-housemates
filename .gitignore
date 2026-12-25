@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+build/
+code.txt
+updates-from.txt
+.DS_Store
+apart.json
